@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://saiganeshmarketing.vercel.app/sitemap.xml
+Sitemap: https://saiganeshmarketinghyd.com/sitemap.xml

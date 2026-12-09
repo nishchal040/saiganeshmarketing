@@ -1,114 +1,160 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  
+
   <!-- Home Page -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/hero-luxury-bath.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Luxury%20Bathroom%20Showroom-6.png</image:loc>
+      <image:title>Sai Ganesh Marketing Luxury Bathroom and Sanitaryware Showroom</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/showroom-tiles.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Elegant%20Marble%20Slab%20Showroom-2.png</image:loc>
+      <image:title>Vitrified and Marble-Look Floor Tiles Showroom Secunderabad</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/pipes-fittings.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Plumbing%20Showroom%20Display.png</image:loc>
+      <image:title>CPVC and UPVC Plumbing Pipes and Fittings</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Electrical%20and%20Lighting%20Showroom.png</image:loc>
+      <image:title>Architectural Lighting and Electrical Solutions</image:title>
     </image:image>
   </url>
 
   <!-- About Us -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/about</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/about</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/showroom-brands.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Marble%20Slab%20Showroom-5.png</image:loc>
+      <image:title>About Sai Ganesh Marketing Secunderabad</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Bathroom%20Fixture%20Showroom-1.png</image:loc>
+      <image:title>Sai Ganesh Marketing Authorized Dealers</image:title>
     </image:image>
   </url>
 
   <!-- Services -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/services</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/services</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/showroom-sanitaryware.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Marble%20Bathroom%20Showcase-4.png</image:loc>
+      <image:title>Sanitaryware, Electrical, Plumbing and Tile Supply Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Luxury%20Bathroom%20Showroom-3.png</image:loc>
+      <image:title>Sanitaryware Solutions Hyderabad</image:title>
     </image:image>
   </url>
 
   <!-- Products & Categories -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/categories</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/categories</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/luxury-sanitaryware.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Marble%20Tile%20Showroom-6.png</image:loc>
+      <image:title>Vitrified Tiles and Slabs Catalog</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/showroom-tiles.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Electrical%20Showroom%20Display.png</image:loc>
+      <image:title>Electrical Switchgear, Wiring and LED Lighting</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/electrical-lighting.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Organised%20Electrical%20Hardware%20Showroom.png</image:loc>
+      <image:title>Modular Switches and Smart Electrical Automation</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Plumbing%20Showroom%20Display.png</image:loc>
+      <image:title>CPVC and UPVC Plumbing Catalog</image:title>
+    </image:image>
+  </url>
+
+  <!-- Official Product Catalogue PDF -->
+  <url>
+    <loc>https://saiganeshmarketinghyd.com/assets/Sai_Ganesh_Marketing_Catalogue.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
 
   <!-- Projects -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/projects</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/projects</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/hero-luxury-bath.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Luxury%20Bathroom%20Showroom-6.png</image:loc>
+      <image:title>Completed Residential and Commercial Projects</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Organised%20Plumbing%20Supply%20Warehouse.png</image:loc>
+      <image:title>Commercial Plumbing Supply Projects</image:title>
     </image:image>
   </url>
 
   <!-- Project Details -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/project-details</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/project-details</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Why Choose Us -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/whychooseus</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/whychooseus</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Marble%20Bathroom%20Showroom-5.png</image:loc>
+      <image:title>Why Choose Sai Ganesh Marketing</image:title>
+    </image:image>
   </url>
 
   <!-- Blogs & News -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/blogs</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/blogs</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Plumbing%20Supply%20Warehouse%20Workbench.png</image:loc>
+      <image:title>Building Materials Buying Guides and Technical Blogs</image:title>
+    </image:image>
   </url>
 
   <!-- Article Reader -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/article</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/article</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Contact Us -->
   <url>
-    <loc>https://saiganeshmarketing.vercel.app/contactus</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://saiganeshmarketinghyd.com/contactus</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://saiganeshmarketing.vercel.app/assets/showroom-brands.webp</image:loc>
+      <image:loc>https://saiganeshmarketinghyd.com/assets/Modern%20Tile%20Showroom%20Interior-4.png</image:loc>
+      <image:title>Visit Sai Ganesh Marketing Showroom in Padmarao Nagar Secunderabad</image:title>
     </image:image>
   </url>
 
